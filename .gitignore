@@ -222,3 +222,4 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 climate_data.csv
+Climate-risk-and-health-prediction-project/anaconda_projects/
